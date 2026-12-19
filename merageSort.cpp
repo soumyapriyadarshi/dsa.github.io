@@ -38,7 +38,7 @@ void printArray(vector<int> &arr1, vector<int> &arr2) {
 }
 
 int main() {
-    vector<int> arr1 = {1, 2, 3, 0, 0, 0};
+    vector<int> arr1 = {1, 2, 3};
     vector<int> arr2 = {4, 5, 6};
 
     merageSort(arr1, arr2);
